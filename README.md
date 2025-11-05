@@ -1,0 +1,1 @@
+# adaiki061.github.io
